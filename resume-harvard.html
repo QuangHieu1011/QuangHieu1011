@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lưu Quang Hiếu — Résumé</title>
+  <style>
+    @page { size: A4; margin: 0.58in 0.68in; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #111; background: #fff; font: 10pt/1.32 "Times New Roman", Times, serif; }
+    main { width: 100%; }
+    header { text-align: center; margin-bottom: 12pt; }
+    h1 { margin: 0 0 3pt; font-size: 21pt; font-weight: 700; letter-spacing: .3pt; }
+    .title { margin: 0 0 4pt; font-size: 10pt; font-weight: 700; }
+    .contact { margin: 0; font-size: 9.5pt; }
+    a { color: #111; text-decoration: none; }
+    section { margin: 0 0 10pt; }
+    h2 { margin: 0 0 5pt; padding-bottom: 2pt; border-bottom: 1px solid #222; font-size: 10.5pt; line-height: 1.15; font-weight: 700; letter-spacing: .65pt; text-transform: uppercase; }
+    p { margin: 0; }
+    .skills p { margin: 0 0 2pt; }
+    .project-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; margin-bottom: 2pt; }
+    .project-title strong { font-size: 10.5pt; }
+    .project-title .role { font-weight: 700; white-space: nowrap; }
+    .project-link { margin: 0 0 3pt; font-size: 9.5pt; font-style: italic; }
+    ul { margin: 3pt 0 0; padding-left: 15pt; }
+    li { margin: 0 0 3pt; padding-left: 1pt; }
+    .label { font-weight: 700; }
+    @media print { body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Lưu Quang Hiếu</h1>
+      <p class="title">BACKEND DEVELOPER</p>
+      <p class="contact"><a href="mailto:luuquanghieu9.6pht@gmail.com">luuquanghieu9.6pht@gmail.com</a> &nbsp;|&nbsp; <a href="https://github.com/QuangHieu1011">github.com/QuangHieu1011</a></p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>Backend Developer specializing in Node.js and Express.js, with strong JavaScript skills and experience collaborating on React applications. Experienced in building REST APIs, authentication, e-commerce workflows, and service integrations.</p>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><span class="label">Frontend:</span> React, JavaScript</p>
+      <p><span class="label">Backend:</span> Node.js, Express.js, REST APIs</p>
+      <p><span class="label">Database:</span> MongoDB, MySQL, Mongoose</p>
+      <p><span class="label">Application &amp; integrations:</span> JWT, OpenRouter, Socket.IO, PayPal Sandbox</p>
+    </section>
+
+    <section>
+      <h2>Project Experience</h2>
+      <div class="project-title">
+        <strong>Electronic Commerce Web — TechStore</strong>
+        <span class="role">Backend Developer</span>
+      </div>
+      <p class="project-link">Full-stack e-commerce platform for technology products · <a href="https://github.com/QuangHieu1011/Electronic-Commerce-Web">Project repository</a></p>
+      <ul>
+        <li>Built REST APIs and CRUD operations for users, products, orders, reviews, and promotions.</li>
+        <li>Implemented JWT authentication, Google sign-in, OTP flows, and middleware-based route access control.</li>
+        <li>Developed order and inventory workflows using MongoDB transactions, with real-time updates through Socket.IO.</li>
+        <li>Integrated PayPal Sandbox and an OpenRouter-powered recommendation chatbot; added AI-assisted review moderation with email alerts for administrators.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
