@@ -7,6 +7,7 @@
 Building practical web applications, APIs, and real-time features.
 
 [![Email](https://img.shields.io/badge/Email-Contact-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luuquanghieu9.6pht@gmail.com)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-087f82?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CV.pdf)
 [![Featured project](https://img.shields.io/badge/Featured-E--Commerce%20Platform-111827?style=for-the-badge&logo=github)](https://github.com/QuangHieu1011/Electronic-Commerce-Web)
 
 </div>
